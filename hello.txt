@@ -1,1 +1,4 @@
-git add 
+git add
+Welcome to Git
+Learning Git commands
+My first Git project  
